@@ -69,7 +69,7 @@ This lite version is the system itself. The paid Agent Hub Kit adds:
 - **Automated tests** for the watcher.
 - **The full setup guide.** A 2-minute preflight access test, step-by-step core setup, watcher setup and troubleshooting, and a billing warning for Claude Code users with an API key set.
 
-Get the full kit: TODO-GUMROAD-LINK (storefront not connected yet; this placeholder is replaced before publishing)
+Get the full kit: https://julescape0145.gumroad.com/l/xcpihp
 
 ---
 
